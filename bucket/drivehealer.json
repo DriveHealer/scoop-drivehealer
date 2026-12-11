@@ -1,0 +1,68 @@
+{
+    "version": "1.4.9",
+    "description": "Completely free, portable data recovery and drive toolkit for Windows with zero telemetry and zero upsells.",
+    "homepage": "https://drivehealer.com/",
+    "license": "Freeware",
+    "notes": "DriveHealer needs administrator rights to read drives directly. Right-click the shortcut and choose Run as administrator if Windows does not prompt.",
+    "architecture": {
+        "64bit": {
+            "url": "https://drivehealer.com/downloads/DriveHealer-1.4.9.exe#/DriveHealer.exe",
+            "hash": "b1c438b9b2ca95f2d4d8cb2f9e097e401bbe2a253d8c7963e0ffdeebac9e1095"
+        }
+    },
+    "shortcuts": [
+        [
+            "DriveHealer.exe",
+            "DriveHealer"
+        ]
+    ],
+    "checkver": {
+        "url": "https://drivehealer.com/version.json",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://drivehealer.com/downloads/DriveHealer-$version.exe#/DriveHealer.exe",
+                "hash": {
+                    "url": "https://drivehealer.com/version.json",
+                    "jsonpath": "$.sha256"
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
